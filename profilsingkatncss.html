@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Almyra</title>
+
+    <style>
+        /* RESET */
+        * {  
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: #4f46e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .foto-profil {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 60%;
+            display: block;
+            margin: 0 auto 15px;
+            border: 3px solid #4f46e5;
+        }
+
+        /* NAVBAR */ /*ada flexboxnya*/
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #4338ca;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* MAIN */ /*css grid*/
+        main {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        /* ARTICLE  */
+        article {
+            margin-top: 10px;
+            padding: 15px;
+            background: #eef2ff;
+            border-radius: 8px;
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        /* FORM */
+        form input,
+        form select,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        /* BUTTON */
+        button {
+            background: #4f46e5;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #3730a3;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1e1e2f;
+            color: white;
+            margin-top: 20px;
+        }
+
+        /* RESPONSIVE TABLET */ /*responsive design*/
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* 📱 RESPONSIVE MOBILE */
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 20px;
+            }
+
+            section {
+                padding: 15px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Profil Almyra Febriana Feriza</h1>
+    </header>
+
+    <nav>
+        <a href="#tentang">Aboute Me</a>
+        <a href="#artikel">Article</a>
+        <a href="#daftar">Registration Form</a>
+    </nav>
+
+    <main>
+        <section id="tentang">
+            <img src="foto gwech.jpeg" alt="Foto Almyra" class="foto-profil"> 
+            <h2>About Me</h2>
+            <p>Hallo everyone, Now currently learning to create a simple website using semantic HTML.</p>
+        </section>
+
+        <section id="artikel">
+            <h2>Article</h2>
+
+            <article>
+                <h3>Learn Basic HTML</h3>
+                <p>HTML is the basic material for creating website structures..</p>
+            </article>
+        </section>
+
+        <section id="daftar" style="grid-column: span 2;">
+            <h2>Registration Form</h2>
+
+            <form action="#" method="post">
+                
+                <label>Name:</label>
+                <input type="text" name="name" required>
+
+                <label>Email:</label>
+                <input type="email" name="email" required>
+
+                <label>Number Phone:</label>
+                <input type="tel" name="hp" required>
+
+                <label>Category:</label>
+                <select name="kategori" required>
+                    <option value="">-- Select --</option>
+                    <option value="pelajar">Student</option>
+                    <option value="mahasiswa">Mahasiswa</option>
+                    <option value="umum">General</option>
+                </select>
+
+                <label>Massage:</label>
+                <textarea name="Pesan" rows="4" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section> 
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 Almyra.</p>
+    </footer>
+
+</body>
+</html>

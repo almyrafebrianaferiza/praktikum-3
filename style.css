@@ -1,0 +1,100 @@
+
+
+/*ini dasarnya ya al*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*ini css di body*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #615a5a;
+    line-height: 1.6;
+}
+
+/*di headernya*/
+header {
+    background-color: #1e5696;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/*navbar*/
+nav {
+    background-color: #615a5a;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2d3136;
+}
+
+/* Main */
+main {
+    padding: 20px;
+}
+
+/* Section */
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/*judulnya*/
+h1, h2, h3 {
+    margin-bottom: 10px;
+}
+
+/* Artikel */
+article {
+    margin-top: 10px;
+}
+
+/* Form */
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}

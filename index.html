@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header, nav, footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            margin-right: 10px;
+            text-decoration: none;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        form {
+            max-width: 400px;
+        }
+        input, select, textarea {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 8px;
+        }
+        button {
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Profil Saya</h1>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#artikel">Artikel</a>
+        <a href="#daftar">Daftar</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- SECTION: Tentang -->
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
+            <p>Halo! Saya sedang belajar membuat website sederhana menggunakan HTML semantik.</p>
+        </section>
+
+        <!-- SECTION: Artikel -->
+        <section id="artikel">
+            <h2>Artikel</h2>
+
+            <!-- ARTICLE -->
+            <article>
+                <h3>Belajar HTML Dasar</h3>
+                <p>HTML adalah bahasa dasar untuk membuat struktur website.</p>
+            </article>
+
+            <article>
+                <h3>Pentingnya Semantic HTML</h3>
+                <p>Semantic HTML membantu struktur website lebih rapi dan mudah dipahami.</p>
+            </article>
+        </section>
+
+        <!-- SECTION: FORM PENDAFTARAN -->
+        <section id="daftar">
+            <h2>Form Pendaftaran</h2>
+
+            <form action="#" method="post">
+                
+                <!-- Nama -->
+                <label>Nama:</label>
+                <input type="text" name="nama" required>
+
+                <!-- Email -->
+                <label>Email:</label>
+                <input type="email" name="email" required>
+
+                <!-- Nomor HP -->
+                <label>Nomor HP:</label>
+                <input type="tel" name="hp" required>
+
+                <!-- Pilihan Kategori -->
+                <label>Kategori:</label>
+                <select name="kategori" required>
+                    <option value="">-- Pilih --</option>
+                    <option value="pelajar">Pelajar</option>
+                    <option value="mahasiswa">Mahasiswa</option>
+                    <option value="umum">Umum</option>
+                </select>
+
+                <!-- Pesan -->
+                <label>Pesan:</label>
+                <textarea name="pesan" rows="4" required></textarea>
+
+                <!-- Tombol -->
+                <button type="submit">Daftar</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Profil Saya</p>
+    </footer>
+
+</body>
+</html>
